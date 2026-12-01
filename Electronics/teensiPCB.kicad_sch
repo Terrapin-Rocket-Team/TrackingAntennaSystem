@@ -4913,12 +4913,6 @@
 		(uuid "6b220fd7-9919-46f8-b5b3-9ed00a467151")
 	)
 	(junction
-		(at 173.736 154.686)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "78dc41b7-dce2-4604-9029-e0e573472d9b")
-	)
-	(junction
 		(at 132.08 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5001,12 +4995,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f623f08d-a67f-48ec-afa9-eba6a130ba50")
-	)
-	(junction
-		(at 178.816 171.196)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f6b5bd93-a477-4942-afae-cfb40f139e00")
 	)
 	(junction
 		(at 116.84 246.38)
@@ -5244,7 +5232,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.736 154.686) (xy 178.816 154.686)
+			(xy 167.386 154.686) (xy 178.816 154.686)
 		)
 		(stroke
 			(width 0)
@@ -5554,16 +5542,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.736 166.116) (xy 173.736 171.196)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e730a09-683a-4626-821a-5095ae6c2d7f")
-	)
-	(wire
-		(pts
 			(xy 295.656 162.306) (xy 309.626 162.306)
 		)
 		(stroke
@@ -5761,16 +5739,6 @@
 			(type default)
 		)
 		(uuid "578a2ed0-08bf-4b02-8b9e-5a1dc4bee0c2")
-	)
-	(wire
-		(pts
-			(xy 173.736 171.196) (xy 178.816 171.196)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b2b6903-dcad-40bb-948e-2cbcac9803f4")
 	)
 	(wire
 		(pts
@@ -6014,16 +5982,6 @@
 	)
 	(wire
 		(pts
-			(xy 178.816 171.196) (xy 178.816 178.816)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7eade9e5-e199-4de8-bda0-da7685b2f991")
-	)
-	(wire
-		(pts
 			(xy 264.16 81.28) (xy 264.16 88.9)
 		)
 		(stroke
@@ -6134,7 +6092,7 @@
 	)
 	(wire
 		(pts
-			(xy 178.816 166.116) (xy 178.816 171.196)
+			(xy 178.816 166.116) (xy 178.816 178.816)
 		)
 		(stroke
 			(width 0)
@@ -6604,16 +6562,6 @@
 	)
 	(wire
 		(pts
-			(xy 167.386 154.686) (xy 173.736 154.686)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc23bf32-5c2c-4fa9-b2be-f95fc3282ee6")
-	)
-	(wire
-		(pts
 			(xy 331.47 182.88) (xy 349.25 182.88)
 		)
 		(stroke
@@ -6691,16 +6639,6 @@
 			(type default)
 		)
 		(uuid "d8bc6363-741a-4aad-a2a6-04898a82734b")
-	)
-	(wire
-		(pts
-			(xy 173.736 154.686) (xy 173.736 161.036)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d91bd744-46e5-4d11-8892-adf1b7722f83")
 	)
 	(wire
 		(pts
@@ -15171,88 +15109,6 @@
 			(project "teensiPCB"
 				(path "/ba786cef-8ef6-45a2-be74-19524883f146"
 					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 173.736 163.576 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c20cf89b-6655-439e-94d7-81a65273876a")
-		(property "Reference" "C6"
-			(at 176.276 162.3122 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ".1 uF"
-			(at 176.276 164.8522 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 173.736 163.576 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.736 163.576 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 173.736 163.576 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a9e77b13-96ee-4a6a-9421-2b3cebc92880")
-		)
-		(pin "1"
-			(uuid "08f0c56e-9642-4def-95d2-518e07574e95")
-		)
-		(instances
-			(project "teensiPCB"
-				(path "/ba786cef-8ef6-45a2-be74-19524883f146"
-					(reference "C6")
 					(unit 1)
 				)
 			)
