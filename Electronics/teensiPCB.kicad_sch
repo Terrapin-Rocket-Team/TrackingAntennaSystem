@@ -772,61 +772,37 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "2026-12-07_21-02-06:V20PW10-M3_I"
+		(symbol "Antenna_Protection:PTVS24VZ1UPDZ"
 			(pin_names
-				(offset 0.254)
+				(offset 0.65)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 20.32 10.16 0)
+			(property "Reference" "D"
+				(at 0 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "V20PW10-M3/I"
-				(at 20.32 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "SMT_10-M3/I_VIS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/doc?87678"
-				(at 0 0 0)
+			(property "Value" "PTVS24VZ1UPDZ"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
 				)
 			)
-			(property "Description" ""
-				(at 0 0 0)
+			(property "Footprint" "Antenna_Protection:PTVS24VZ1UPDZ_HWSON6_SOT8044-1"
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -836,18 +812,8 @@
 					)
 				)
 			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "V20PW10-M3/I"
-				(at 0 0 0)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS24VZ1UPD.pdf"
+				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -857,8 +823,8 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SMT_10-M3/I_VIS SMT_10-M3/I_VIS-M SMT_10-M3/I_VIS-L"
-				(at 0 0 0)
+			(property "Description" "24 V unidirectional low-clamp TVS, Nexperia PTVS24VZ1UPDZ. HWSON6: anodes 1-3 and exposed pad 7; cathodes 4-6."
+				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -868,165 +834,150 @@
 					)
 				)
 			)
-			(symbol "V20PW10-M3_I_0_1"
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 17.78 0)
-					)
+			(symbol "PTVS24VZ1UPDZ_0_1"
+				(rectangle
+					(start -5.08 10.16)
+					(end 5.08 -2.54)
 					(stroke
-						(width 0.127)
+						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy 17.78 0) (xy 17.78 -10.16)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
+				(text "TVS  K->+24V"
+					(at 0 1.27 0)
+					(effects
+						(font
+							(size 0.9 0.9)
+						)
 					)
 				)
-				(polyline
-					(pts
-						(xy 17.78 -5.08) (xy 20.32 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 17.78 -10.16) (xy 7.62 -10.16)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 20.32 -2.54) (xy 22.86 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 20.32 -7.62) (xy 20.32 -2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 20.32 -7.62) (xy 22.86 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 22.86 -5.08) (xy 27.94 -5.08)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 22.86 -7.62) (xy 22.86 -2.54)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 0 0 0)
-					(length 7.62)
-					(name "1"
+			)
+			(symbol "PTVS24VZ1UPDZ_1_1"
+				(pin passive line
+					(at -7.62 7.62 0)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
-				(pin unspecified line
-					(at 0 -10.16 0)
-					(length 7.62)
-					(name "2"
+				(pin passive line
+					(at -7.62 5.08 0)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 				)
-				(pin unspecified line
-					(at 33.02 -5.08 180)
-					(length 7.62)
-					(name "K"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 7.62 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "A_EP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
 							)
 						)
 					)
@@ -5025,6 +4976,12 @@
 		(uuid "080a18be-8fd3-4db3-8bb0-bcb36a209be1")
 	)
 	(junction
+		(at 297.18 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "125d1cce-0115-4777-ac29-42968e8c5b92")
+	)
+	(junction
 		(at 31.75 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5079,6 +5036,12 @@
 		(uuid "2f18e1a5-1ee8-47b1-9262-ec7efe4af8c1")
 	)
 	(junction
+		(at 321.31 217.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "32cb0bb3-05c8-4ed7-9126-bf6d6e5c4baf")
+	)
+	(junction
 		(at 166.37 246.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5127,6 +5090,12 @@
 		(uuid "57bf9fbe-1803-4a4c-b848-4124f92f18f0")
 	)
 	(junction
+		(at 297.18 219.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59b5e1ac-4a35-4e5d-bc8d-1eb007ac9603")
+	)
+	(junction
 		(at 361.95 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5169,6 +5138,12 @@
 		(uuid "6b220fd7-9919-46f8-b5b3-9ed00a467151")
 	)
 	(junction
+		(at 321.31 219.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ea2df0f-426b-4f60-9dda-801fe0a1e154")
+	)
+	(junction
 		(at 132.08 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5179,12 +5154,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7c54d84c-deda-4cce-b041-861323c3e0a6")
-	)
-	(junction
-		(at 292.1 205.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "949729c0-5a9e-4355-accd-579945a9cab2")
 	)
 	(junction
 		(at 257.556 180.086)
@@ -5211,6 +5180,12 @@
 		(uuid "aba2bf5d-05ea-4d9d-a650-63cdf4fffc33")
 	)
 	(junction
+		(at 297.18 222.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3343b76-b5e6-46e5-96e9-1c48aaf9e3c5")
+	)
+	(junction
 		(at 46.99 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5221,6 +5196,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca58c719-3902-4d57-b6bd-6201e5a28909")
+	)
+	(junction
+		(at 321.31 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cbf05b06-8f06-4f01-b394-905ae540cab9")
 	)
 	(junction
 		(at 285.496 162.306)
@@ -5550,16 +5531,6 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 200.66) (xy 292.1 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "131e1110-fb9f-4415-b613-858ae8d83234")
-	)
-	(wire
-		(pts
 			(xy 184.15 233.68) (xy 184.15 247.65)
 		)
 		(stroke
@@ -5610,16 +5581,6 @@
 	)
 	(wire
 		(pts
-			(xy 325.12 205.74) (xy 330.2 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d637bed-35dc-4a98-8f79-16b1b7b81c2c")
-	)
-	(wire
-		(pts
 			(xy 285.496 175.006) (xy 285.496 177.546)
 		)
 		(stroke
@@ -5647,6 +5608,16 @@
 			(type default)
 		)
 		(uuid "2374c53c-9041-46b0-a9ec-5e3634639421")
+	)
+	(wire
+		(pts
+			(xy 297.18 222.25) (xy 299.72 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "259d25c0-e330-4491-b093-e30379e640fb")
 	)
 	(wire
 		(pts
@@ -5717,6 +5688,16 @@
 			(type default)
 		)
 		(uuid "2d393095-3754-4c15-a013-877e1c575061")
+	)
+	(wire
+		(pts
+			(xy 321.31 222.25) (xy 321.31 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d80d7c3-8a39-467b-8cfc-ad36d76c3328")
 	)
 	(wire
 		(pts
@@ -5950,6 +5931,16 @@
 	)
 	(wire
 		(pts
+			(xy 321.31 205.74) (xy 330.2 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f2d795c-699f-4518-a672-c6640cec6505")
+	)
+	(wire
+		(pts
 			(xy 127 246.38) (xy 127 226.06)
 		)
 		(stroke
@@ -6030,6 +6021,16 @@
 	)
 	(wire
 		(pts
+			(xy 297.18 219.71) (xy 299.72 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "599cccf3-005a-4350-9758-1a129f4deb4c")
+	)
+	(wire
+		(pts
 			(xy 166.37 246.38) (xy 167.64 246.38)
 		)
 		(stroke
@@ -6100,6 +6101,16 @@
 	)
 	(wire
 		(pts
+			(xy 297.18 224.79) (xy 297.18 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68cf129a-a1bd-49f7-88d5-12fc433c1f23")
+	)
+	(wire
+		(pts
 			(xy 212.09 105.41) (xy 212.09 113.03)
 		)
 		(stroke
@@ -6117,6 +6128,26 @@
 			(type default)
 		)
 		(uuid "69c4e91f-16b8-4e1d-8285-7ac74a555213")
+	)
+	(wire
+		(pts
+			(xy 297.18 222.25) (xy 297.18 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b1c8e47-5326-4450-b2e7-29815a6eea4b")
+	)
+	(wire
+		(pts
+			(xy 299.72 217.17) (xy 297.18 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b3561a0-7eef-40b0-9dec-c1d7cfb3d619")
 	)
 	(wire
 		(pts
@@ -6360,6 +6391,16 @@
 	)
 	(wire
 		(pts
+			(xy 297.18 217.17) (xy 297.18 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f00a694-05e9-42f5-9c25-deee2b666804")
+	)
+	(wire
+		(pts
 			(xy 295.656 175.006) (xy 295.656 177.546)
 		)
 		(stroke
@@ -6470,6 +6511,16 @@
 	)
 	(wire
 		(pts
+			(xy 314.96 222.25) (xy 321.31 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d81e876-4198-4af0-8607-3b04dbeab19f")
+	)
+	(wire
+		(pts
 			(xy 237.236 172.466) (xy 237.236 180.086)
 		)
 		(stroke
@@ -6497,6 +6548,16 @@
 			(type default)
 		)
 		(uuid "9ef6affd-1cad-480a-84ef-b25a7a906993")
+	)
+	(wire
+		(pts
+			(xy 314.96 217.17) (xy 321.31 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f0fb8b6-0ec4-4ba2-84f0-6b2eaf8e3607")
 	)
 	(wire
 		(pts
@@ -6560,7 +6621,7 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 205.74) (xy 292.1 205.74)
+			(xy 308.61 205.74) (xy 321.31 205.74)
 		)
 		(stroke
 			(width 0)
@@ -6890,6 +6951,16 @@
 	)
 	(wire
 		(pts
+			(xy 299.72 224.79) (xy 297.18 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d50050f3-d014-4976-a2f8-28e5ca0d156a")
+	)
+	(wire
+		(pts
 			(xy 359.41 100.33) (xy 361.95 100.33)
 		)
 		(stroke
@@ -6897,6 +6968,16 @@
 			(type default)
 		)
 		(uuid "d60f346a-e0f4-4599-a579-ceedf07196eb")
+	)
+	(wire
+		(pts
+			(xy 314.96 219.71) (xy 321.31 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6a8df20-0ace-4f08-bf4f-8fdc3f5b891b")
 	)
 	(wire
 		(pts
@@ -6937,6 +7018,16 @@
 			(type default)
 		)
 		(uuid "d9602639-c4bd-471b-97c7-137d2865a8af")
+	)
+	(wire
+		(pts
+			(xy 321.31 219.71) (xy 321.31 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d995e6d3-7001-4abe-a1c8-2e9e11d2d7f5")
 	)
 	(wire
 		(pts
@@ -7040,6 +7131,16 @@
 	)
 	(wire
 		(pts
+			(xy 321.31 217.17) (xy 321.31 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e89f0962-1558-4d3c-9e13-3197ba3a0b29")
+	)
+	(wire
+		(pts
 			(xy 342.9 44.45) (xy 336.55 44.45)
 		)
 		(stroke
@@ -7087,16 +7188,6 @@
 			(type default)
 		)
 		(uuid "ef55a45f-acb1-4f11-90fd-38ffea9fcd2d")
-	)
-	(wire
-		(pts
-			(xy 292.1 205.74) (xy 292.1 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3c9472e-6ce9-4d51-832e-92b6452b0da1")
 	)
 	(wire
 		(pts
@@ -7167,6 +7258,16 @@
 			(type default)
 		)
 		(uuid "fd153cf3-4791-4539-94e2-750eb47bca77")
+	)
+	(wire
+		(pts
+			(xy 297.18 219.71) (xy 297.18 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd614737-f203-409e-ac67-ad93107718a9")
 	)
 	(wire
 		(pts
@@ -9121,6 +9222,101 @@
 			(project "teensiPCB"
 				(path "/ba786cef-8ef6-45a2-be74-19524883f146"
 					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Antenna_Protection:PTVS24VZ1UPDZ")
+		(at 307.34 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1bc9858a-5a18-4756-8547-c6138c70064b")
+		(property "Reference" "D1"
+			(at 307.34 209.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PTVS24VZ1UPDZ"
+			(at 307.34 212.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TPS_footprint:PTVS24VZ1UPDZ_HWSON6_SOT8044-1"
+			(at 307.34 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS24VZ1UPD.pdf"
+			(at 307.34 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24 V unidirectional low-clamp TVS, Nexperia PTVS24VZ1UPDZ. HWSON6: anodes 1-3 and exposed pad 7; cathodes 4-6."
+			(at 307.34 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "1d118e54-3b08-46e7-883f-ac485d1dcb25")
+		)
+		(pin "1"
+			(uuid "74157263-9808-457f-8410-737965fa6db1")
+		)
+		(pin "6"
+			(uuid "349655cf-0b08-4cca-b4f8-61ba4516834b")
+		)
+		(pin "2"
+			(uuid "9d5f7c86-c2aa-4dbf-8c80-f24b6ba5ae10")
+		)
+		(pin "3"
+			(uuid "18f0a8b7-b452-4ba4-a462-4d5f44983b57")
+		)
+		(pin "4"
+			(uuid "f85641de-9793-4d33-99c9-a291e197e4b6")
+		)
+		(pin "7"
+			(uuid "19e6486b-d142-4d85-9672-e57406e01d5a")
+		)
+		(instances
+			(project "teensiPCB"
+				(path "/ba786cef-8ef6-45a2-be74-19524883f146"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -12454,90 +12650,6 @@
 		)
 	)
 	(symbol
-		(lib_id "2026-12-07_21-02-06:V20PW10-M3_I")
-		(at 292.1 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6eb51de9-4f96-42a2-b500-957cec9a68ae")
-		(property "Reference" "U1"
-			(at 306.578 206.248 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "V20PW10-M3/I"
-			(at 319.532 201.168 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "TPS_footprint:SMT_10-M3&slash_I_VIS-M"
-			(at 292.1 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/doc?87678"
-			(at 292.1 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 292.1 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "fe9dec09-f312-4187-8825-c329ccb7e2cd")
-		)
-		(pin "2"
-			(uuid "3768fbb2-6fd2-4ad3-8a3c-9906d6a6d899")
-		)
-		(pin "1"
-			(uuid "4ce7d838-f420-4195-a642-c1c71cbe0fd7")
-		)
-		(instances
-			(project "teensiPCB"
-				(path "/ba786cef-8ef6-45a2-be74-19524883f146"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 147.32 251.46 180)
 		(unit 1)
@@ -13488,7 +13600,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 275.59 205.74 0)
+		(at 308.61 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13499,7 +13611,7 @@
 		(fields_autoplaced yes)
 		(uuid "91b620db-6a1e-4e44-946f-3dd849200434")
 		(property "Reference" "#PWR029"
-			(at 275.59 209.55 0)
+			(at 308.61 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13510,7 +13622,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 275.59 200.66 0)
+			(at 308.61 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13520,7 +13632,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 275.59 205.74 0)
+			(at 308.61 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13531,7 +13643,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 275.59 205.74 0)
+			(at 308.61 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13542,7 +13654,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 275.59 205.74 0)
+			(at 308.61 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16130,6 +16242,84 @@
 			(project "teensiPCB"
 				(path "/ba786cef-8ef6-45a2-be74-19524883f146"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 297.18 229.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "de8c8859-7de2-41e1-92cd-e5083c8f1c52")
+		(property "Reference" "#PWR049"
+			(at 297.18 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 297.18 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 297.18 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 297.18 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 297.18 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6c3ca67-d1f1-4fcf-8d2c-74992614ab10")
+		)
+		(instances
+			(project "teensiPCB"
+				(path "/ba786cef-8ef6-45a2-be74-19524883f146"
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
